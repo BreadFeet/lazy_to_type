@@ -1,0 +1,11 @@
+{
+  "text_file": "text_to_type.txt",
+  "countdown_seconds": 5,
+  "start_hotkey": "ctrl+alt+s",
+  "stop_hotkey": "ctrl+alt+q",
+  "typing_delay_ms": 35,
+  "line_delay_ms": 150,
+  "preview_characters": 200,
+  "strip_trailing_newline": false,
+  "wait_before_exit_seconds": 0
+}
